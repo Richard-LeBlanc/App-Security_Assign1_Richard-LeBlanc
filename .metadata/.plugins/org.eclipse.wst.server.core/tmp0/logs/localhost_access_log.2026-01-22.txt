@@ -1,0 +1,12 @@
+127.0.0.1 - - [22/Jan/2026:17:05:11 -0500] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [22/Jan/2026:17:05:12 -0500] "GET /Assign1_Richard-LeBlanc/Registration.jsp HTTP/1.1" 200 2722
+0:0:0:0:0:0:0:1 - - [22/Jan/2026:17:05:47 -0500] "POST /Assign1_Richard-LeBlanc/RegisterServlet HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [22/Jan/2026:17:05:47 -0500] "GET /Assign1_Richard-LeBlanc/Registration.jsp HTTP/1.1" 200 2722
+0:0:0:0:0:0:0:1 - - [22/Jan/2026:17:07:16 -0500] "POST /Assign1_Richard-LeBlanc/RegisterServlet HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [22/Jan/2026:17:07:16 -0500] "GET /Assign1_Richard-LeBlanc/index.jsp HTTP/1.1" 200 161
+0:0:0:0:0:0:0:1 - - [22/Jan/2026:17:09:36 -0500] "GET /Assign1_Richard-LeBlanc/Registration.jsp HTTP/1.1" 200 2722
+0:0:0:0:0:0:0:1 - - [22/Jan/2026:17:09:36 -0500] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [22/Jan/2026:17:10:35 -0500] "POST /Assign1_Richard-LeBlanc/RegisterServlet HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [22/Jan/2026:17:10:35 -0500] "GET /Assign1_Richard-LeBlanc/Registration.jsp HTTP/1.1" 200 2722
+0:0:0:0:0:0:0:1 - - [22/Jan/2026:17:11:03 -0500] "POST /Assign1_Richard-LeBlanc/RegisterServlet HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [22/Jan/2026:17:11:03 -0500] "GET /Assign1_Richard-LeBlanc/index.jsp HTTP/1.1" 200 161
